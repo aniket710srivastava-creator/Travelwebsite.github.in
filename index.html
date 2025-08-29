@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tour Travels - Explore the World</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Singapore Travels Tour</h1>
+      <nav id="nav">
+        <ul id="menu">
+          <li><a href="#">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Explore the World with Us</h2>
+      <p>Your adventure begins here.</p>
+      <a href="#destinations" class="btn">Discover Destinations</a>
+    </div>
+  </section>
+
+  <section id="destinations" class="destinations">
+    <div class="container">
+      <h2>Top Destinations</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="image2.jpg" alt="Beach Paradise" />
+          <h3>Singapore</h3>
+          <p>Crystal-clear waters and white sandy beaches await you.</p>
+        </div>
+        <div class="card">
+          <img src="image3.jpg" alt="Mountain Escape" />
+          <h3>Little Guilin</h3>
+          <p>Majestic mountains and cozy chalets in Singapore.</p>
+        </div>
+        <div class="card">
+          <img src="image4.jpg" alt="City Lights" />
+          <h3>China Town</h3>
+          <p>Experience the vibrant culture and neon cityscapes of China Town.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="757430dd-0d15-4404-8ea9-bce99bd774b0">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="phone" placeholder="Mobile Number" required></textarea>
+      <textarea name="address" placeholder="Address" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Singapore Travels Tour. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
